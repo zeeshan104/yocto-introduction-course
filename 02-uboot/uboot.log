@@ -1,0 +1,34 @@
+
+Type [C-a] [C-h] to see available commands
+Terminal ready
+
+
+U-Boot 2026.10 (Dec 19 2026 - 17:25:09 +0500)
+
+DRAM:  3.9 GiB
+RPI 4 Model B (0xc03115)
+Core:  215 devices, 17 uclasses, devicetree: board
+MMC:   mmcnr@7e300000: 1, mmc@7e340000: 0
+Unable to read "uboot.env" from mmc0:1...
+In:    serial,usbkbd
+Out:   serial,vidconsole
+Err:   serial,vidconsole
+Net:   eth0: ethernet@7d580000
+
+PCIe BRCM: link up, 5.0 Gbps x1 (SSC)
+starting USB...
+USB XHCI 1.00
+Bus xhci_pci: 2 USB Device(s) found
+       scanning usb for storage devices... 0 Storage Device(s) found
+Hit any key to stop autoboot: 0
+U-Boot> version
+U-Boot 2026.10 (Dec 19 2026 - 17:25:09 +0500)
+
+aarch64-linux-gcc.br_real (toolchains.bootlin.com 2026.08-1) 15.3.0
+GNU ld (GNU Binutils) 2.45.1
+U-Boot> mmc list
+mmcnr@7e300000: 1
+mmc@7e340000: 0 (SD)
+U-Boot> echo u-boot working :)
+u-boot working :)
+U-Boot>
